@@ -1,6 +1,3 @@
-Development
------------
-
 OPEN is developed using Libgdx - a cross-platform game and visualization development framework. As a Libgdx project, it uses Gradle to manage dependencies, the build process, and IDE integration. Gradle is set up to use multi-project builds with the following sub-projects:
 
 -   Android
