@@ -73,7 +73,7 @@ The *open/core/resources/cause\_and\_effect.json* file contains data about the p
 #### cause\_and\_effect.json
 | Structure               | Type                     | Description                                                                                                                                                        |
 |-------------------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| cause_and_effect.json | `Map<String, [Theme](https://github.com/OpenTheWindows/OPEN/wiki/How-to-contribute/#theme)>` | A map of `(theme_name, theme_data)` pairs. The only constraint is that the theme name should be the same as the name of the theme folder containing the resources. |
+| cause_and_effect.json | `Map<String, Theme>` | A map of `(theme_name, theme_data)` pairs. The only constraint is that the theme name should be the same as the name of the theme folder containing the resources. |
 
 
 #### Theme
