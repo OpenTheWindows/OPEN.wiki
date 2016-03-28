@@ -68,6 +68,9 @@ There are three general steps for creating a new game theme:
 3.  Update the *open/core/resources/cause\_and\_effect.json* JSON file with the new theme data. More on this [here](#_Updating_the_cause).
 
 ### <span id="_Updating_the_cause" class="anchor"><span id="_Toc446663910" class="anchor"></span></span>Updating the cause and effect JSON file
+The *open/core/resources/cause\_and\_effect.json* file contains data about the placement of image and animation objects for each theme of the game. To add a theme, you need to add a new `(theme_name, theme_data)` entry in the JSON file. Below you can see the JSON file specifications:
+
+
 
 Creating animations
 -------------------
