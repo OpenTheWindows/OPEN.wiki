@@ -24,7 +24,7 @@ On this level, there is a theme object that will move linearly after a player’
 Below are the required resources:
 
 -   A background image (light-background.png) on which the object moves.
--   An animation file (animation-idle-object.atlas) of the object while it’s idle (before a player clicks on it). More about creating animations read [here](#_Creating_animations).
+-   An animation file (animation-idle-object.atlas) of the object while it’s idle (before a player clicks on it). More about creating animations read [here](https://github.com/OpenTheWindows/OPEN/wiki/How-to-contribute#creating-animations).
 -   An animation file (animation-moving-object.atlas) of the object while it is moving.
 -   Audio guidance file (audio-guidance-cause-and-effect.mp3) that is played on level start.
 -   Sound effect for the moving object (moving-object-sound.mp3). For example, this is a car engine sound in the car theme.
@@ -39,7 +39,7 @@ The resources for this level are same as for Level 2, except for the audio guida
 Below are the required resources:
 
 -   A background image (light-background.png) on which the object moves.
--   An animation file (animation-idle-object.atlas) of the object while it’s idle (before a player clicks on it). More about creating animations read [here](#_Creating_animations).
+-   An animation file (animation-idle-object.atlas) of the object while it’s idle (before a player clicks on it). More about creating animations read [here](https://github.com/OpenTheWindows/OPEN/wiki/How-to-contribute#creating-animations).
 -   An animation file (animation-moving-object.atlas) of the object while it is moving.
 -   Audio guidance file (audio-guidance-drag-and-drop.mp3) that is played on level start.
 -   Sound effect for the moving object (moving-object-sound.mp3). For example, this is a car engine sound in the car theme.
@@ -64,8 +64,8 @@ For this screen, the below resources are needed:
 There are three general steps for creating a new game theme:
 
 1.  Create a new folder with the theme name and place it in the *open\\core\\resources\\theme\\* directory.
-2.  Add all the mentioned resources inside the folder. A summary of all theme resources can be found [here](#_Summary_of_all).
-3.  Update the *open/core/resources/cause\_and\_effect.json* JSON file with the new theme data. More on this [here](#_Updating_the_cause).
+2.  Add all the mentioned resources inside the folder. A summary of all theme resources can be found [here](https://github.com/OpenTheWindows/OPEN/wiki/How-to-contribute#summary-of-all-theme-resources).
+3.  Update the *open/core/resources/cause\_and\_effect.json* JSON file with the new theme data. More on this [here](https://github.com/OpenTheWindows/OPEN/wiki/How-to-contribute#updating-the-cause-and-effect-json-file).
 
 ### <span id="_Updating_the_cause" class="anchor"><span id="_Toc446663910" class="anchor"></span></span>Updating the cause and effect JSON file
 The *open/core/resources/cause\_and\_effect.json* file contains data about the placement of image and animation objects for each theme of the game. To add a theme, you need to add a new `(theme_name, theme_data)` entry in the JSON file. Below you can see the JSON file specifications:
