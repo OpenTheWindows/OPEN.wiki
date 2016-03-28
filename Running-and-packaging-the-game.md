@@ -2,8 +2,9 @@ The project uses a Gradle wrapper so there is no need to install Gradle locally 
 
 In the table, you can find some of the commonly used Gradle commands. More on Gradle and Libgdx, can be found [here](https://github.com/libgdx/libgdx/wiki).
 
-| gradlew build            | Build the project                                                                        |
+| Command                  | Description                                                                              |
 |--------------------------|------------------------------------------------------------------------------------------|
+| gradlew build            | Build the project                                                                        |
 | gradlew desktop:run      | Runs the desktop version of the game                                                     |
 | gradlew desktop:dist     | Packages a JAR file of the desktop game                                                  |
 | gradlew desktop:launch4j | Creates an exe file from the desktop game                                                |
