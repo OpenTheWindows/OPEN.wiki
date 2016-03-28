@@ -70,7 +70,24 @@ There are three general steps for creating a new game theme:
 ### <span id="_Updating_the_cause" class="anchor"><span id="_Toc446663910" class="anchor"></span></span>Updating the cause and effect JSON file
 The *open/core/resources/cause\_and\_effect.json* file contains data about the placement of image and animation objects for each theme of the game. To add a theme, you need to add a new `(theme_name, theme_data)` entry in the JSON file. Below you can see the JSON file specifications:
 
+#### cause\_and\_effect.json
+| Structure               | Type                     | Description                                                                                                                                                        |
+|-------------------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| cause_and_effect.json | `Map<String, >` | A map of `(theme_name, theme_data)` pairs. The only constraint is that the theme name should be the same as the name of the theme folder containing the resources. |
 
+
+#### Theme
+| Structure                | Type                                 | Description                                                                                                                                                                       |
+|--------------------------|--------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| start_point             | `Point`                                | The start position of the theme object.                                                                                                                                           |
+| result_animation\_point | `Point`                                | The position of (un)happy animation object on the Action Result Screen.                                                                                                           |
+| levels                   | `Map<String, List<Point>>` | A map of `(level, list_of_stand_points)` pairs containing the stand points for all 4 levels. The stand points are the places where the object stops moving after player’s click. |
+
+#### Point
+| Structure | Type    | Description            |
+|-----------|---------|------------------------|
+| x         | `Integer `| position on the x-axis |
+| y         | `Integer `| position on the y-axis |
 
 Creating animations
 -------------------
