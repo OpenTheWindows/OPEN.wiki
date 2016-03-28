@@ -66,3 +66,6 @@ There are three general steps for creating a new game theme:
 1.  Create a new folder with the theme name and place it in the *open\\core\\resources\\theme\\* directory.
 2.  Add all the mentioned resources inside the folder. A summary of all theme resources can be found [here](#_Summary_of_all).
 3.  Update the *open/core/resources/cause\_and\_effect.json* JSON file with the new theme data. More on this [here](#_Updating_the_cause).
+
+### <span id="_Updating_the_cause" class="anchor"><span id="_Toc446663910" class="anchor"></span></span>Updating the cause and effect JSON file
+
