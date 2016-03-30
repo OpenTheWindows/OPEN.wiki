@@ -1,7 +1,7 @@
 * [Home](https://github.com/OpenTheWindows/OPEN/wiki)
 * [Development](https://github.com/OpenTheWindows/OPEN/wiki/Development)
 * [Running and packaging the game](https://github.com/OpenTheWindows/OPEN/wiki/Running-and-packaging-the-game)
-* [Game structure](https://github.com/OpenTheWindows/OPEN/wiki/Running-and-packaging-the-game)
+* [Game structure](https://github.com/OpenTheWindows/OPEN/wiki/Game-structure)
 * [How to contribute](https://github.com/OpenTheWindows/OPEN/wiki/How-to-contribute)
    * [Theme constraints](https://github.com/OpenTheWindows/OPEN/wiki/How-to-contribute#theme-constraints)
    * [Creating a new theme](https://github.com/OpenTheWindows/OPEN/wiki/How-to-contribute#creating-a-new-theme)
